@@ -172,6 +172,6 @@ Scan, order, pay. A full-stack ordering platform for a café, where guests, kitc
 
 I'm glad to talk about computer vision research, AI evaluation, and machine learning engineering roles.
 
-**[gashahundemise.vercel.app](https://gashahundemise.vercel.app/)** · **[gashahundemise21@gmail.com](mailto:gashahundemise21@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/gashahun-demise/)** · **[Résumé on request](mailto:gashahundemise21@gmail.com?subject=R%C3%A9sum%C3%A9%20request)**
+**[gashahundemise.vercel.app](https://gashahundemise.vercel.app/)** · **[gashahundemise21@gmail.com](mailto:gashahundemise21@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/gashahun-demise/)** · **[ORCID](https://orcid.org/0009-0003-5608-6712)** · **[Résumé on request](mailto:gashahundemise21@gmail.com?subject=R%C3%A9sum%C3%A9%20request)**
 
 <sub>Addis Ababa, Ethiopia · UTC+3 · Works remotely</sub>
