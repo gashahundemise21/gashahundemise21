@@ -42,7 +42,7 @@ React, Django REST Framework, PostgreSQL, Docker · [Live demo](https://hope-lou
 | [**Internship management system**](https://github.com/gashahun21/Internship-Management-System) | One placement record shared by students, advisors, supervisors and companies ([case study](https://gashahundemise.vercel.app/projects/internship-hub)) | Django, Channels, React |
 | [**Evaluation dashboard**](https://gashahundemise.vercel.app/projects/evaluation-dashboard) | Runs model evaluations and charts their performance (source not public) | React, FastAPI, PyTest |
 | [**Data validation toolkit**](https://gashahundemise.vercel.app/projects/data-validation-toolkit) | Flags inconsistencies in large datasets and benchmarks configurations (source not public) | Python, Pandas, NumPy |
-| [**TaskFlow**](https://github.com/gashahundemise21/task-board-app) | Typed Kanban board with search, filters and component tests | React, TypeScript, Vite |
+| [**TaskFlow**](https://github.com/gashahundemise21/task-board-app) | Typed Kanban board with search, status changes and component tests | React, TypeScript, Vite |
 | [**Portfolio**](https://github.com/gashahundemise21/gashahun-demise-portfolio) | Source of my website, with content and accessibility tests | Next.js, TypeScript |
 
 ## Experience
