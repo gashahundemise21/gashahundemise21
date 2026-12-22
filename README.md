@@ -20,11 +20,9 @@ I'm a computer vision researcher at the [Ethiopian Artificial Intelligence Insti
 
 ## What I do
 
-| | |
-| :-- | :-- |
-| **See it** | Computer vision and deep learning: classification, detection and segmentation, from labeling guidelines and clean datasets to models small enough for a phone. |
-| **Prove it** | AI evaluation: RL environments, deterministic graders, benchmarks and rubrics, with negative controls that catch reward hacking and data leakage. |
-| **Ship it** | Full-stack engineering: React and TypeScript front ends, Django and FastAPI services, PostgreSQL, Docker and CI/CD. |
+- **See it.** Computer vision and deep learning: classification, detection and segmentation, from labeling guidelines and clean datasets to models small enough for a phone.
+- **Prove it.** AI evaluation: RL environments, deterministic graders, benchmarks and rubrics, with negative controls that catch reward hacking and data leakage.
+- **Ship it.** Full-stack engineering: React and TypeScript front ends, Django and FastAPI services, PostgreSQL, Docker and CI/CD.
 
 ## Selected work
 
@@ -41,7 +39,7 @@ React, Django REST Framework, PostgreSQL, Docker · [Live demo](https://hope-lou
 | Project | What it does | Built with |
 | :-- | :-- | :-- |
 | [**SaaSForge**](https://github.com/gashahundemise21/saasforge) | Multi-tenant SaaS reference build, with tests that check one organization can't reach another's data | FastAPI, PostgreSQL, Redis, Next.js |
-| [**Internship management system**](https://github.com/gashahun21/Internship-Management-System) | One placement record shared by students, advisors, supervisors and companies ([case study](https://gashahundemise.vercel.app/projects/internship-hub)) | Django, Channels, React |
+| [**Internship management system**](https://gashahundemise.vercel.app/projects/internship-hub) | One placement record shared by students, advisors, supervisors and companies | Django, Channels, React |
 | [**Evaluation dashboard**](https://gashahundemise.vercel.app/projects/evaluation-dashboard) | Runs model evaluations and charts their performance (source not public) | React, FastAPI, PyTest |
 | [**Data validation toolkit**](https://gashahundemise.vercel.app/projects/data-validation-toolkit) | Flags inconsistencies in large datasets and benchmarks configurations (source not public) | Python, Pandas, NumPy |
 | [**TaskFlow**](https://github.com/gashahundemise21/task-board-app) | Typed Kanban board with search, status changes and component tests | React, TypeScript, Vite |
