@@ -2,7 +2,7 @@
   <a href="https://gashahundemise.vercel.app/">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="assets/intro-poster.jpg">
-      <img src="assets/intro.webp" width="100%" alt="A 26-second silent introduction to Gashahun Demise, AI engineer, computer vision researcher and software developer in Addis Ababa, Ethiopia. It shows an enset leaf turning yellow and asks whether it is sick or just old; a grader that passes a reference solution and fails an untouched repo and a hard-coded answer; and Hope Lounge, a café QR ordering app. It ends on gashahundemise.vercel.app.">
+      <img src="assets/intro.webp" width="100%" alt="A 24-second silent 3D film built from 2,880 moving pixels. They spell Gashahun Demise, AI engineer, computer vision researcher and software developer. They fly apart and form a city street that separates into labelled layers, titled See it. They rebuild as an evaluation matrix, titled Prove it. They become working app screens, titled Ship it. Then they spell the name again.">
     </picture>
   </a>
 </p>
@@ -14,17 +14,19 @@
   <a href="mailto:gashahundemise21@gmail.com?subject=R%C3%A9sum%C3%A9%20request"><img src="assets/btn-resume.svg" height="40" alt="Résumé on request"></a>
 </p>
 
-I build computer vision models, the evaluations that prove them, and the software that ships them.
+I build AI systems from first pixel to finished product: models that see, evaluations that prove they work, and the software that puts them in people's hands.
 
-At the [Ethiopian Artificial Intelligence Institute](https://aii.et/) (EAII) I research computer vision for agriculture. On contract, I design coding RL environments and deterministic graders for frontier-model training at **Tensium**.
+I'm a computer vision researcher at the [Ethiopian Artificial Intelligence Institute](https://aii.et/), and I design coding RL environments and graders for frontier-model training on contract at **Tensium**.
+
+## What I do
+
+| | |
+| :-- | :-- |
+| **See it** | Computer vision and deep learning: classification, detection and segmentation, from labeling guidelines and clean datasets to models small enough for a phone. |
+| **Prove it** | AI evaluation: RL environments, deterministic graders, benchmarks and rubrics, with negative controls that catch reward hacking and data leakage. |
+| **Ship it** | Full-stack engineering: React and TypeScript front ends, Django and FastAPI services, PostgreSQL, Docker and CI/CD. |
 
 ## Selected work
-
-### Enset disease classification
-
-Is that yellow leaf sick, or just old? I'm developing a lightweight model that tells bacterial wilt from natural leaf ageing in enset, a staple crop in Ethiopia. The paper, *Senescence-Aware Enset Disease Classification Using Deep Learning Models*, is in preparation, and results will be shared when it is published.
-
-Python, TensorFlow, Keras, OpenCV, TensorFlow Lite · [Research overview](https://gashahundemise.vercel.app/#research)
 
 ### Hope Lounge
 
@@ -43,6 +45,7 @@ React, Django REST Framework, PostgreSQL, Docker · [Live demo](https://hope-lou
 | [**Evaluation dashboard**](https://gashahundemise.vercel.app/projects/evaluation-dashboard) | Runs model evaluations and charts their performance (source not public) | React, FastAPI, PyTest |
 | [**Data validation toolkit**](https://gashahundemise.vercel.app/projects/data-validation-toolkit) | Flags inconsistencies in large datasets and benchmarks configurations (source not public) | Python, Pandas, NumPy |
 | [**TaskFlow**](https://github.com/gashahundemise21/task-board-app) | Typed Kanban board with search, status changes and component tests | React, TypeScript, Vite |
+| [**Password generator**](https://github.com/gashahundemise21/secure-password-generator-app) | Strong passwords made in the browser with the Web Crypto API, never sent anywhere | React, Vite, Vitest |
 | [**Portfolio**](https://github.com/gashahundemise21/gashahun-demise-portfolio) | Source of my website, with content and accessibility tests | Next.js, TypeScript |
 
 ## Experience
@@ -63,7 +66,7 @@ React, Django REST Framework, PostgreSQL, Docker · [Live demo](https://hope-lou
 - Build deterministic graders and containerized runs in Python and Docker, with reference solutions and negative controls against reward hacking.
 
 **Ethiopian Artificial Intelligence Institute**
-- Develop computer vision for plant-disease classification, agricultural monitoring, and crop and animal growth assessment.
+- Develop computer vision for agriculture, from image classification to monitoring and growth assessment.
 - Run annotation pipelines: class taxonomies, labeling guidelines, edge-case rules and QA.
 - Curate and validate image datasets, and convert annotations across YOLO, COCO and Pascal VOC.
 
