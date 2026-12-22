@@ -1,5 +1,5 @@
 <p>
-  <a href="assets/intro.mp4">
+  <a href="https://gashahundemise.vercel.app/">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="assets/intro-poster.jpg">
       <img src="assets/intro.webp" width="100%" alt="A 26-second silent introduction to Gashahun Demise, AI engineer, computer vision researcher and software developer in Addis Ababa, Ethiopia. It shows an enset leaf turning yellow and asks whether it is sick or just old; a grader that passes a reference solution and fails an untouched repo and a hard-coded answer; and Hope Lounge, a café QR ordering app. It ends on gashahundemise.vercel.app.">
