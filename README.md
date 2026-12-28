@@ -18,6 +18,8 @@ I build AI systems from first pixel to finished product: models that see, evalua
 
 I'm a computer vision researcher at the [Ethiopian Artificial Intelligence Institute](https://aii.et/), and I design coding RL environments and graders for frontier-model training on contract at **Tensium**.
 
+**Open to computer vision, AI evaluation and machine learning engineering roles.** Based in Addis Ababa (UTC+3), working remotely.
+
 ## What I do
 
 - **See it.** Computer vision and deep learning: classification, detection and segmentation, from labeling guidelines and clean datasets to models small enough for a phone.
@@ -25,6 +27,43 @@ I'm a computer vision researcher at the [Ethiopian Artificial Intelligence Insti
 - **Ship it.** Full-stack engineering: React and TypeScript front ends, Django and FastAPI services, PostgreSQL, Docker and CI/CD.
 
 ## Selected work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/gashahundemise21/RealTime-MultiObject-Tracker-YOLOv11"><img src="https://raw.githubusercontent.com/gashahundemise21/RealTime-MultiObject-Tracker-YOLOv11/HEAD/docs/demo.gif" width="100%" alt="Street scene from above: each pedestrian has a numbered box and a trail, with a counting line and a shaded zone"></a>
+
+### Real-Time Multi-Object Tracker
+
+Follows people and vehicles through video and counts line crossings and time in a zone. YOLO11 detects; I wrote the tracker itself from scratch.
+
+- **53 FPS** on 1080p video, on an M1 laptop with the smallest detector
+- **Level with BoT-SORT** on MOT17 with the same detections: 50.1 against 50.3 HOTA
+
+Python, YOLO11, OpenCV, NumPy, SciPy<br>
+[Source](https://github.com/gashahundemise21/RealTime-MultiObject-Tracker-YOLOv11) · [Case study](https://gashahundemise.vercel.app/projects/mot-tracker)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/gashahundemise21/Edge-Anomaly-Vision-Inspector"><img src="https://raw.githubusercontent.com/gashahundemise21/Edge-Anomaly-Vision-Inspector/HEAD/docs/examples.png" width="100%" alt="Seven products in three rows: the photo, the true defect, and the model's heatmap marking the defect"></a>
+
+### Edge Anomaly Vision Inspector
+
+Finds manufacturing defects and shows where they are, after training only on photos of good parts.
+
+- **0.977 image AUROC**, averaged over the 15 MVTec AD categories
+- **Under 9 MB** per model, as one ONNX file that runs without PyTorch
+
+Python, PyTorch, ONNX Runtime, OpenCV<br>
+[Source](https://github.com/gashahundemise21/Edge-Anomaly-Vision-Inspector) · [Case study](https://gashahundemise.vercel.app/projects/edge-anomaly-inspector)
+
+</td>
+</tr>
+</table>
+
+<sub>Sample images adapted from [MOT17](https://motchallenge.net/) (CC BY-NC-SA 3.0) and [MVTec AD](https://www.mvtec.com/company/research/datasets/mvtec-ad) (CC BY-NC-SA 4.0).</sub>
 
 ### Hope Lounge
 
@@ -94,6 +133,7 @@ React, Django REST Framework, PostgreSQL, Docker · [Live demo](https://hope-lou
 
 <p>
   <img src="assets/icons/tensorflow.svg" width="48" height="48" alt="TensorFlow" title="TensorFlow">
+  <img src="assets/icons/pytorch.svg" width="48" height="48" alt="PyTorch" title="PyTorch">
   <img src="assets/icons/keras.svg" width="48" height="48" alt="Keras" title="Keras">
   <img src="assets/icons/opencv.svg" width="48" height="48" alt="OpenCV" title="OpenCV">
   <img src="assets/icons/scikitlearn.svg" width="48" height="48" alt="scikit-learn" title="scikit-learn">
@@ -127,7 +167,7 @@ React, Django REST Framework, PostgreSQL, Docker · [Live demo](https://hope-lou
 
 **Evaluation:** RL environments, deterministic graders, rubrics, adversarial testing, leakage checks
 
-**Also:** SQL, TensorFlow Lite, Grad-CAM
+**Also:** SQL, YOLO, ONNX Runtime, TensorFlow Lite, Grad-CAM
 
 ## Education
 
@@ -140,5 +180,3 @@ I speak Amharic and Afaan Oromoo natively, and English at a professional level.
 ## Contact
 
 I'm glad to talk about computer vision research, AI evaluation and machine learning engineering roles. Email is best: **[gashahundemise21@gmail.com](mailto:gashahundemise21@gmail.com)**. You can also find me on [LinkedIn](https://www.linkedin.com/in/gashahun-demise/) and [ORCID](https://orcid.org/0009-0003-5608-6712).
-
-<sub>Addis Ababa, Ethiopia · UTC+3 · Works remotely</sub>

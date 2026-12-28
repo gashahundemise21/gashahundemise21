@@ -18,6 +18,7 @@ ICONS = {
     "c": ("C", "c", "original"),
     "cplusplus": ("C++", "cplusplus", "original"),
     "tensorflow": ("TensorFlow", "tensorflow", "original"),
+    "pytorch": ("PyTorch", "pytorch", "original"),
     "keras": ("Keras", "keras", "original"),
     "opencv": ("OpenCV", "opencv", "original"),
     "scikitlearn": ("scikit-learn", "scikitlearn", "original"),
