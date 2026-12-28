@@ -28,42 +28,27 @@ I'm a computer vision researcher at the [Ethiopian Artificial Intelligence Insti
 
 ## Selected work
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### Real-Time Multi-Object Tracker
 
 <a href="https://github.com/gashahundemise21/RealTime-MultiObject-Tracker-YOLOv11"><img src="https://raw.githubusercontent.com/gashahundemise21/RealTime-MultiObject-Tracker-YOLOv11/HEAD/docs/demo.gif" width="100%" alt="Street scene from above: each pedestrian has a numbered box and a trail, with a counting line and a shaded zone"></a>
-
-### Real-Time Multi-Object Tracker
 
 Follows people and vehicles through video and counts line crossings and time in a zone. YOLO11 detects; I wrote the tracker itself from scratch.
 
 - **53 FPS** on 1080p video, on an M1 laptop with the smallest detector
 - **Level with BoT-SORT** on MOT17 with the same detections: 50.1 against 50.3 HOTA
 
-Python, YOLO11, OpenCV, NumPy, SciPy<br>
-[Source](https://github.com/gashahundemise21/RealTime-MultiObject-Tracker-YOLOv11) · [Case study](https://gashahundemise.vercel.app/projects/mot-tracker)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://github.com/gashahundemise21/Edge-Anomaly-Vision-Inspector"><img src="https://raw.githubusercontent.com/gashahundemise21/Edge-Anomaly-Vision-Inspector/HEAD/docs/examples.png" width="100%" alt="Seven products in three rows: the photo, the true defect, and the model's heatmap marking the defect"></a>
+Python, YOLO11, OpenCV, NumPy, SciPy · [Source](https://github.com/gashahundemise21/RealTime-MultiObject-Tracker-YOLOv11) · [Case study](https://gashahundemise.vercel.app/projects/mot-tracker) · Clip adapted from [MOT17](https://motchallenge.net/), CC BY-NC-SA 3.0
 
 ### Edge Anomaly Vision Inspector
+
+<a href="https://github.com/gashahundemise21/Edge-Anomaly-Vision-Inspector"><img src="https://raw.githubusercontent.com/gashahundemise21/Edge-Anomaly-Vision-Inspector/HEAD/docs/examples.png" width="100%" alt="Seven products in three rows: the photo, the true defect, and the model's heatmap marking the defect"></a>
 
 Finds manufacturing defects and shows where they are, after training only on photos of good parts.
 
 - **0.977 image AUROC**, averaged over the 15 MVTec AD categories
 - **Under 9 MB** per model, as one ONNX file that runs without PyTorch
 
-Python, PyTorch, ONNX Runtime, OpenCV<br>
-[Source](https://github.com/gashahundemise21/Edge-Anomaly-Vision-Inspector) · [Case study](https://gashahundemise.vercel.app/projects/edge-anomaly-inspector)
-
-</td>
-</tr>
-</table>
-
-<sub>Sample images adapted from [MOT17](https://motchallenge.net/) (CC BY-NC-SA 3.0) and [MVTec AD](https://www.mvtec.com/company/research/datasets/mvtec-ad) (CC BY-NC-SA 4.0).</sub>
+Python, PyTorch, ONNX Runtime, OpenCV · [Source](https://github.com/gashahundemise21/Edge-Anomaly-Vision-Inspector) · [Case study](https://gashahundemise.vercel.app/projects/edge-anomaly-inspector) · Photos adapted from [MVTec AD](https://www.mvtec.com/company/research/datasets/mvtec-ad), CC BY-NC-SA 4.0
 
 ### Hope Lounge
 
