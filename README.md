@@ -80,11 +80,54 @@ React, Django REST Framework, PostgreSQL, Docker · [Live demo](https://hope-lou
 
 ## Tools
 
-- **Vision and ML:** Python, TensorFlow, Keras, OpenCV, scikit-learn, TensorFlow Lite, Grad-CAM, NumPy, Pandas
-- **Evaluation:** RL environments, deterministic graders, rubrics, adversarial testing, leakage checks
-- **Web:** TypeScript, React, Next.js, Tailwind CSS, Django, FastAPI, Node.js, Express.js
-- **Data and delivery:** PostgreSQL, MySQL, Docker, Linux, CI/CD, PyTest, Jest
-- **Also:** C/C++, SQL
+**Languages**
+
+<p>
+  <img src="assets/icons/python.svg" width="48" height="48" alt="Python" title="Python">
+  <img src="assets/icons/typescript.svg" width="48" height="48" alt="TypeScript" title="TypeScript">
+  <img src="assets/icons/javascript.svg" width="48" height="48" alt="JavaScript" title="JavaScript">
+  <img src="assets/icons/c.svg" width="48" height="48" alt="C" title="C">
+  <img src="assets/icons/cplusplus.svg" width="48" height="48" alt="C++" title="C++">
+</p>
+
+**Vision and ML**
+
+<p>
+  <img src="assets/icons/tensorflow.svg" width="48" height="48" alt="TensorFlow" title="TensorFlow">
+  <img src="assets/icons/keras.svg" width="48" height="48" alt="Keras" title="Keras">
+  <img src="assets/icons/opencv.svg" width="48" height="48" alt="OpenCV" title="OpenCV">
+  <img src="assets/icons/scikitlearn.svg" width="48" height="48" alt="scikit-learn" title="scikit-learn">
+  <img src="assets/icons/numpy.svg" width="48" height="48" alt="NumPy" title="NumPy">
+  <img src="assets/icons/pandas.svg" width="48" height="48" alt="Pandas" title="Pandas">
+</p>
+
+**Web**
+
+<p>
+  <img src="assets/icons/react.svg" width="48" height="48" alt="React" title="React">
+  <img src="assets/icons/nextjs.svg" width="48" height="48" alt="Next.js" title="Next.js">
+  <img src="assets/icons/tailwindcss.svg" width="48" height="48" alt="Tailwind CSS" title="Tailwind CSS">
+  <img src="assets/icons/django.svg" width="48" height="48" alt="Django" title="Django">
+  <img src="assets/icons/fastapi.svg" width="48" height="48" alt="FastAPI" title="FastAPI">
+  <img src="assets/icons/nodejs.svg" width="48" height="48" alt="Node.js" title="Node.js">
+  <img src="assets/icons/express.svg" width="48" height="48" alt="Express.js" title="Express.js">
+</p>
+
+**Data and delivery**
+
+<p>
+  <img src="assets/icons/postgresql.svg" width="48" height="48" alt="PostgreSQL" title="PostgreSQL">
+  <img src="assets/icons/mysql.svg" width="48" height="48" alt="MySQL" title="MySQL">
+  <img src="assets/icons/docker.svg" width="48" height="48" alt="Docker" title="Docker">
+  <img src="assets/icons/linux.svg" width="48" height="48" alt="Linux" title="Linux">
+  <img src="assets/icons/githubactions.svg" width="48" height="48" alt="GitHub Actions" title="GitHub Actions">
+  <img src="assets/icons/pytest.svg" width="48" height="48" alt="PyTest" title="PyTest">
+  <img src="assets/icons/jest.svg" width="48" height="48" alt="Jest" title="Jest">
+</p>
+
+**Evaluation:** RL environments, deterministic graders, rubrics, adversarial testing, leakage checks
+
+**Also:** SQL, TensorFlow Lite, Grad-CAM
 
 ## Education
 
