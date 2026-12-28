@@ -2,7 +2,7 @@
   <a href="https://gashahundemise.vercel.app/">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="assets/intro-poster.jpg">
-      <img src="assets/intro.webp" width="100%" alt="A 24-second silent 3D film built from 2,880 moving pixels. They spell Gashahun Demise, AI engineer, computer vision researcher and software developer. They fly apart and form a city street that separates into labelled layers, titled See it. They rebuild as an evaluation matrix, titled Prove it. They become working app screens, titled Ship it. Then they spell the name again.">
+      <img src="assets/intro.webp" width="100%" alt="A 27-second silent 3D film built from 2,880 moving pixels. They spell Gashahun Demise, AI engineer, computer vision researcher and software developer. They fly apart and form a city street that separates into labelled layers, titled See it. The Real-Time Multi-Object Tracker follows people and vehicles on a busy street, and the Edge Anomaly Vision Inspector marks defects on four products. The pixels rebuild as an evaluation matrix, titled Prove it. Then comes Ship it, with Hope Lounge, a QR ordering app for a café in three languages, on a computer and a phone. The pixels spell the name again.">
     </picture>
   </a>
 </p>
