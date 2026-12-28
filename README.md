@@ -28,7 +28,7 @@ I'm a computer vision researcher at the [Ethiopian Artificial Intelligence Insti
 
 ### Hope Lounge
 
-<a href="https://github.com/gashahundemise21/hope-lounge"><img src="https://raw.githubusercontent.com/gashahundemise21/hope-lounge/HEAD/docs/screenshots/live-orders.jpg" width="100%" alt="Hope Lounge staff dashboard: a live board with new, preparing and ready-to-serve orders by table"></a>
+<a href="https://github.com/gashahundemise21/hope-lounge"><img src="assets/hope-lounge-menu.jpg" width="100%" alt="Hope Lounge customer page: the café menu with categories, prices, add-to-cart buttons and a switch between English, Afaan Oromoo and Amharic"></a>
 
 Guests at a café scan a table QR code, order in English, Amharic or Afaan Oromoo, and follow the order until it is served. Staff run the kitchen queue, menu and tables from one dashboard. I led the project and built the frontend, working with Gosaye Woyo.
 
